@@ -2,6 +2,9 @@ Welcome to the documentation wiki!
 
 Implementing JSON web token authentication:
 
+username: webadm
+password: g0rd0n24
+
 https://richardtier.com/2014/02/25/django-rest-framework-user-endpoint/
 
 Backend:
